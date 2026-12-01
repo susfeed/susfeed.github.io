@@ -3,6 +3,7 @@
   "coke": { "number": 1, "name": "Coke on Coke", "logo": "coke.png", "banner": "coke.png" },
   "neil": { "number": 6, "name": "The Neil Channel", "logo": "neil.png", "banner": "banners/neil.png" },
   "milk": { "number": 8, "name": "Milk Toons", "logo": "milk.png", "banner": "banners/milk.png" },
+  "majima": { "number": 10, "name": "Majima Everywhere", "logo": "majima.webp",  "banner": "banners/majima.webp"},
   "keihan": { "number": 24, "name": "Keihan Network", "logo": "keihan.png", "banner": "keihan.png" },
   "pbg": { "number": 30, "name": "PBGMidi", "logo": "pbgmidi.jpg", "banner": "banners/pbgmidi.jpg" },
   "boys": { "number": 42, "name": "The Boys", "logo": "boys.png", "banner": "banners/boys.png" },
@@ -91,8 +92,9 @@
     {"src": "How many puyo could he possibly use.mp4", "channels": ["sus", "neil", "shorts"], "uploaded": "2026-10-21", "description": "Puyo." },
     {"src": "I'm AMONG US man!.mp4", "channels": ["sus", "boys"], "uploaded": "2026-10-31", "description": "He's gonna scare the sus, out of you!" },
     {"src": "Shinji Scream.mp4", "channels": ["sus", "shorts"], "uploaded": "2026-11-01", "description": "AAAAAAAAAAAAAAAAAAA!!!!!!!!" },
-    {"src": "Kiryu Hates Children.mp4", "channels": ["sus", "shorts"], "uploaded": "2026-11-10", "description": "Haruka better not need a car. Bad things will happen..." },
-    {"src": "Majima Everywhere.mp4", "channels": ["sus", "shorts"], "uploaded": "2026-11-11", "description": "KIRYU CHAN" },
-    {"src": "Kiryu Saves Smeff.mp4", "channels": ["sus", "shorts", "neil", "boys"], "uploaded": "2026-11-25", "description": "Right before filming, Kiryu tiger dropped Neil 27 times to get him to stop stealing the joke." }
+    {"src": "Kiryu Hates Children.mp4", "channels": ["sus", "majima", "shorts"], "uploaded": "2026-11-10", "description": "Haruka better not need a car. Bad things will happen..." },
+    {"src": "Majima Everywhere.mp4", "channels": ["sus", "majima", "shorts"], "uploaded": "2026-11-11", "description": "KIRYU CHAN" },
+    {"src": "Kiryu Saves Smeff.mp4", "channels": ["sus", "majima", "shorts", "neil", "boys"], "uploaded": "2026-11-25", "description": "Right before filming, Kiryu tiger dropped Neil 27 times to get him to stop stealing the joke." },
+    {"src": "10 Years in the Joint.mp4", "channels": ["sus", "majima", "shorts", "neil", "boys"], "uploaded": "2026-12-01", "description": "Akira_Nishikiyama.png" }
   ]
 }
